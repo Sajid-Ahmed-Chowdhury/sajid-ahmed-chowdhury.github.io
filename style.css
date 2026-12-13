@@ -1,0 +1,13 @@
+body {
+    font-family:  "Open Sans", sans-serif;
+}
+
+.portfolio-container {
+    margin-top: 200px;
+}
+
+.profile-dp {
+    border-radius: 50%;
+    border: 3px solid black; 
+}
+

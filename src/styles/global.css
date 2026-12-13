@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root { font-family: 'DM Sans', sans-serif; color: #f7f7fb; background: #080a10; font-synthesis: none; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { margin: 0; min-width: 320px; background: #080a10; color: #f7f7fb; }
+body::before { content: ''; position: fixed; inset: 0; z-index: -2; background: radial-gradient(circle at 85% 10%, rgba(121,82,255,.08), transparent 24%), radial-gradient(circle at 10% 45%, rgba(56,189,248,.035), transparent 20%), #080a10; }
+button, input, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+.container { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+.section { padding: 112px 0; position: relative; }
+.section-header { max-width: 620px; margin-bottom: 48px; }
+.section-header--center { margin-inline: auto; text-align: center; }
+.section-kicker { color: #a88cff; font-size: 12px; font-weight: 700; letter-spacing: .18em; margin: 0 0 14px; }
+.section-header h2 { font-family: 'Manrope', sans-serif; font-size: clamp(38px, 5vw, 58px); line-height: 1.03; letter-spacing: -.055em; margin: 0; }
+.section-subtext { color: #9b9daa; font-size: 17px; margin: 16px 0 0; }
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.revealed { opacity: 1; transform: none; }
+::selection { background: rgba(159,103,255,.36); color: white; }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #080a10; }
+::-webkit-scrollbar-thumb { background: #292d3b; border-radius: 20px; }
+@media (max-width: 760px) { .container { width: min(100% - 32px, 1120px); } .section { padding: 82px 0; } .section-header { margin-bottom: 34px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } .reveal { opacity: 1; transform: none; } }
